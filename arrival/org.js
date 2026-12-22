@@ -1,7 +1,7 @@
 /* The arrival config of Entheo Community's AstroLog, read by arrival.js (kit v1.5.2). Served by this AstroLog
    itself (https://entheocommunity.github.io/changelog-astro-public/arrival/).
 
-   A gift, offered by a member, Christopher W (drasticstatic on GitHub), and not yet answered: the community decides
+   Set up by a member, and looked after by Christopher W (drasticstatic on GitHub): the community decides
    what stays. Every fact and link here is one the front page or the community's own site already shows, and nothing is
    said in the community's name. No member, minister or presenter is named.
    Turned off on purpose: giving and the pledge (no address is ever supplied by a helper), a donate page, Gravatar,
@@ -65,7 +65,7 @@
       name: "AstroLog",
       motto: "Everything done to Entheo Community's home on GitHub, in plain words.",
       about:
-        "In its own words, Entheo Community is &ldquo;a nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life&rdquo; (<a href=\"https://www.entheo.community/\">entheo.community</a>). Christopher W (drasticstatic on GitHub), a member, set up this home on GitHub as a gift; it is offered, not yet answered, and the community decides what stays.",
+        "In its own words, Entheo Community is &ldquo;a nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life&rdquo; (<a href=\"https://www.entheo.community/\">entheo.community</a>). Christopher W (drasticstatic on GitHub), a member, set up this home on GitHub and looks after it; nothing here speaks for the community, and the community decides what stays.",
       mark: { src: LOG + "/assets/favicon.svg" },
       home: {
         label: "entheocommunity.github.io",
@@ -154,7 +154,7 @@
         { label: "entheo.community", icon: "leaf", items: ["own", "events", "theirfaq", "contact"] },
         { label: "About this record", icon: "wrench", items: ["roadmap", "sustainability", "reading", "github", { id: "guide", label: "Welcome guide", icon: "signpost", href: "#", open: "guide" }] },
       ],
-      note: "Offered as a gift by a member, Christopher W (drasticstatic on GitHub), and not yet answered. Entheo Community decides what stays. Code MIT, words CC BY-SA 4.0. The name Entheo Community and its mark are the community's own, covered by neither licence.",
+      note: "Set up by a member, and looked after by Christopher W (drasticstatic on GitHub). Nothing here speaks for Entheo Community, and the community decides what stays. Code MIT, words CC BY-SA 4.0. The name Entheo Community and its mark are the community's own, covered by neither licence.",
     },
     contact: {
       title: "Where to find Entheo Community",
@@ -209,7 +209,7 @@
         text: "Choose how much moves, how large the text is, and whether you'd like more contrast for reading.",
       },
       people: {
-        text: "This home is offered to Entheo Community. Every entry says who did the work: so far that is Christopher W (drasticstatic on GitHub), a member, with Alfred (Claude Code), an AI helper.",
+        text: "This home was set up for Entheo Community by a member. Every entry says who did the work: so far that is Christopher W (drasticstatic on GitHub), a member, with Alfred (Claude Code), an AI helper.",
         fine: "No email is used here, and nothing is asked of another site. The community's tile is its own mark. Christopher's is his GitHub profile picture, kept with these pages.",
       },
     },
