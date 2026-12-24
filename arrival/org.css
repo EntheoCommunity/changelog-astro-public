@@ -191,3 +191,37 @@ arrival-avatar[name="Christopher"]::before {
     display: none;
   }
 }
+
+/* ── L.E.X.I.'s corner (src/layouts/Base.astro), in this record's own look ───────────────────
+   Its files come from the front site, at this same address; the colours, corners and faces are these pages' own. The
+   wine marks the community's own words and the leaf marks this site's, as on the front site. It stands above the bar at
+   the foot of the window. */
+:root {
+  --log-leaf: var(--accent);
+}
+#lexi {
+  --ground: var(--background);
+  --ink: var(--foreground);
+  --ink-soft: var(--muted);
+  --accent: var(--pilot);
+  --accent-ink: var(--log-leaf);
+  --rule: var(--border);
+  --leaf: var(--log-leaf);
+  --wash: var(--surface-muted);
+  --tone-deep: #000;
+  --header-h: 0rem;
+  --lexi-lift: 2.75rem;
+  --font-display: var(--font-heading);
+  --font-sans: var(--font-body);
+}
+#lexi :is(.lexi-bud, .lexi-panel) {
+  border-radius: var(--arr-radius);
+  box-shadow: none;
+}
+#lexi .lexi-panel :is(.ask-field, .ask-standing, .ask-cannot, .ask-send, .lexi-tool, .ask-examples button, .ask-actions button) {
+  border-radius: var(--arr-radius);
+}
+/* Room under the last links for it. */
+body .page-foot {
+  padding-bottom: 6rem;
+}
